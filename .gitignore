@@ -1,0 +1,35 @@
+# ---- secrets: never publish these ----
+# application.properties holds the MySQL password, so it stays off GitHub.
+# Share src/main/resources/application.properties.example instead.
+src/main/resources/application.properties
+application.properties
+*.env
+.env
+
+# ---- build output ----
+target/
+build/
+*.class
+*.jar
+*.war
+
+# ---- uploaded files and local data ----
+uploads/
+logs/
+*.log
+
+# ---- Eclipse / IDE ----
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+bin/
+.idea/
+*.iml
+.vscode/
+
+# ---- OS noise ----
+Thumbs.db
+.DS_Store
